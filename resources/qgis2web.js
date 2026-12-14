@@ -12,7 +12,7 @@ var map = new ol.Map({
 });
 
 //initial view - epsg:3857 coordinates if not "Match project CRS"
-map.getView().fit([11158114.375540, -44722.869902, 11177812.933891, -28366.330941], map.getSize());
+map.getView().fit([11150475.168883, -53236.964424, 11185969.356897, -23764.657960], map.getSize());
 
 //change cursor
 function pointerOnFeature(evt) {
@@ -928,7 +928,7 @@ let measuring = false;
 //layer search
 
 var searchLayer = new SearchLayer({
-    layer: lyr_PenggunaanLahanFix_0,
+    layer: lyr_PenggunaanLahanFix_1,
     colName: 'Jenis tutu',
     zoom: 10,
     collapsed: true,
